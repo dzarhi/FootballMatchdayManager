@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-11-29T03:33:41.646Z",
+  "updatedAt": "2026-11-29T13:02:09.017Z",
   "standings": [
     {
       "rank": 1,
@@ -1401,6 +1401,24 @@
       "awayGoals": null
     },
     {
+      "id": "6acc331c9878872a9639ec53",
+      "round": 6,
+      "date": "2026-12-04",
+      "time": "12:10",
+      "kickoffAt": "2026-12-04T10:10:00.000Z",
+      "home": {
+        "id": 8138,
+        "name": "ה.מ יהודה ד' \"צו פיוס\""
+      },
+      "away": {
+        "id": 3204,
+        "name": "מ.כ. מכבי אשקלון \"צו פיוס\""
+      },
+      "finished": false,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
       "id": "6acc331c9878872a9639ec48",
       "round": 6,
       "date": "2026-12-05",
@@ -1413,24 +1431,6 @@
       "away": {
         "id": 5585,
         "name": "הפ' מרמורק רחובות \"צו פיוס\""
-      },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": "6acc331c9878872a9639ec49",
-      "round": 6,
-      "date": "2026-12-05",
-      "time": null,
-      "kickoffAt": null,
-      "home": {
-        "id": 2849,
-        "name": "הפועל כפ\"ס אור"
-      },
-      "away": {
-        "id": 2254,
-        "name": "הפועל ראשל\"צ"
       },
       "finished": false,
       "homeGoals": null,
@@ -1527,24 +1527,6 @@
       "awayGoals": null
     },
     {
-      "id": "6acc331c9878872a9639ec53",
-      "round": 6,
-      "date": "2026-12-05",
-      "time": null,
-      "kickoffAt": null,
-      "home": {
-        "id": 8138,
-        "name": "ה.מ יהודה ד' \"צו פיוס\""
-      },
-      "away": {
-        "id": 3204,
-        "name": "מ.כ. מכבי אשקלון \"צו פיוס\""
-      },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": "6acc331c9878872a9639ec55",
       "round": 6,
       "date": "2026-12-05",
@@ -1557,24 +1539,6 @@
       "away": {
         "id": 4912,
         "name": "מ.ס. קדימה צורן \"צו פיוס\""
-      },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": "6acc331c9878872a9639ec57",
-      "round": 6,
-      "date": "2026-12-05",
-      "time": null,
-      "kickoffAt": null,
-      "home": {
-        "id": 3377,
-        "name": "בית\"ר י-ם \"צו פיוס\""
-      },
-      "away": {
-        "id": 4666,
-        "name": "בני יהודה ת'א"
       },
       "finished": false,
       "homeGoals": null,
@@ -1611,6 +1575,42 @@
       "away": {
         "id": 2134,
         "name": "הפועל ת\"א \"איתי תמיר\""
+      },
+      "finished": false,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "6acc331c9878872a9639ec49",
+      "round": 6,
+      "date": "2026-12-05",
+      "time": "09:00",
+      "kickoffAt": "2026-12-05T07:00:00.000Z",
+      "home": {
+        "id": 2849,
+        "name": "הפועל כפ\"ס אור"
+      },
+      "away": {
+        "id": 2254,
+        "name": "הפועל ראשל\"צ"
+      },
+      "finished": false,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "6acc331c9878872a9639ec57",
+      "round": 6,
+      "date": "2026-12-07",
+      "time": "18:00",
+      "kickoffAt": "2026-12-07T16:00:00.000Z",
+      "home": {
+        "id": 3377,
+        "name": "בית\"ר י-ם \"צו פיוס\""
+      },
+      "away": {
+        "id": 4666,
+        "name": "בני יהודה ת'א"
       },
       "finished": false,
       "homeGoals": null,
