@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-11-29T21:36:58.405Z",
+  "updatedAt": "2026-11-30T03:13:14.658Z",
   "standings": [
     {
       "rank": 1,
@@ -1437,24 +1437,6 @@
       "awayGoals": null
     },
     {
-      "id": "6acc331c9878872a9639ec4a",
-      "round": 6,
-      "date": "2026-12-05",
-      "time": null,
-      "kickoffAt": null,
-      "home": {
-        "id": 1515,
-        "name": "מכבי ב\"ש \"צו פיוס\""
-      },
-      "away": {
-        "id": 2866,
-        "name": "הפועל רעננה"
-      },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": "6acc331c9878872a9639ec4c",
       "round": 6,
       "date": "2026-12-05",
@@ -1545,24 +1527,6 @@
       "awayGoals": null
     },
     {
-      "id": "6acc331c9878872a9639ec58",
-      "round": 6,
-      "date": "2026-12-05",
-      "time": null,
-      "kickoffAt": null,
-      "home": {
-        "id": 6059,
-        "name": "מ.ס. באר שבע \"צו פיוס\""
-      },
-      "away": {
-        "id": 1850,
-        "name": "מכבי חיפה \"שמואל\""
-      },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": "6acc331c9878872a9639ec5a",
       "round": 6,
       "date": "2026-12-05",
@@ -1611,6 +1575,42 @@
       "away": {
         "id": 4666,
         "name": "בני יהודה ת'א"
+      },
+      "finished": false,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "6acc331c9878872a9639ec58",
+      "round": 6,
+      "date": "2026-12-08",
+      "time": "18:00",
+      "kickoffAt": "2026-12-08T16:00:00.000Z",
+      "home": {
+        "id": 6059,
+        "name": "מ.ס. באר שבע \"צו פיוס\""
+      },
+      "away": {
+        "id": 1850,
+        "name": "מכבי חיפה \"שמואל\""
+      },
+      "finished": false,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "6acc331c9878872a9639ec4a",
+      "round": 6,
+      "date": "2026-12-16",
+      "time": "18:00",
+      "kickoffAt": "2026-12-16T16:00:00.000Z",
+      "home": {
+        "id": 1515,
+        "name": "מכבי ב\"ש \"צו פיוס\""
+      },
+      "away": {
+        "id": 2866,
+        "name": "הפועל רעננה"
       },
       "finished": false,
       "homeGoals": null,
