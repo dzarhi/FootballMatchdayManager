@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-11-30T15:00:29.871Z",
+  "updatedAt": "2026-12-01T05:43:21.224Z",
   "standings": [
     {
       "rank": 1,
@@ -203,6 +203,19 @@
     },
     {
       "rank": 16,
+      "id": 2930,
+      "name": "הפ' ירושלים מזרח",
+      "played": 5,
+      "wins": 1,
+      "draws": 1,
+      "losses": 3,
+      "goalsFor": 9,
+      "goalsAgainst": 15,
+      "difference": -6,
+      "points": 4
+    },
+    {
+      "rank": 17,
       "id": 5874,
       "name": "הפועל הרצליה עירוני \"צו פיוס\"",
       "played": 3,
@@ -215,7 +228,7 @@
       "points": 3
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": 4912,
       "name": "מ.ס. קדימה צורן \"צו פיוס\"",
       "played": 4,
@@ -228,7 +241,7 @@
       "points": 3
     },
     {
-      "rank": 18,
+      "rank": 19,
       "id": 8138,
       "name": "ה.מ יהודה ד' \"צו פיוס\"",
       "played": 4,
@@ -241,7 +254,7 @@
       "points": 3
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": 3377,
       "name": "בית\"ר י-ם \"צו פיוס\"",
       "played": 4,
@@ -254,7 +267,7 @@
       "points": 3
     },
     {
-      "rank": 20,
+      "rank": 21,
       "id": 5233,
       "name": "ס. נס ציונה",
       "played": 5,
@@ -267,7 +280,7 @@
       "points": 3
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": 3204,
       "name": "מ.כ. מכבי אשקלון \"צו פיוס\"",
       "played": 5,
@@ -280,29 +293,16 @@
       "points": 3
     },
     {
-      "rank": 22,
-      "id": 2930,
-      "name": "הפ' ירושלים מזרח",
-      "played": 4,
-      "wins": 0,
-      "draws": 1,
-      "losses": 3,
-      "goalsFor": 3,
-      "goalsAgainst": 13,
-      "difference": -10,
-      "points": 1
-    },
-    {
       "rank": 23,
       "id": 1515,
       "name": "מכבי ב\"ש \"צו פיוס\"",
-      "played": 4,
+      "played": 5,
       "wins": 0,
       "draws": 0,
-      "losses": 4,
-      "goalsFor": 2,
-      "goalsAgainst": 26,
-      "difference": -24,
+      "losses": 5,
+      "goalsFor": 4,
+      "goalsAgainst": 32,
+      "difference": -28,
       "points": 0
     },
     {
@@ -1360,9 +1360,9 @@
         "id": 1515,
         "name": "מכבי ב\"ש \"צו פיוס\""
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 6,
+      "awayGoals": 2
     },
     {
       "id": "6acc331c9878872a9639ec33",
