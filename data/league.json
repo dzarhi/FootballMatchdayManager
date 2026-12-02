@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-12-01T16:30:42.582Z",
+  "updatedAt": "2026-12-02T01:35:08.532Z",
   "standings": [
     {
       "rank": 1,
@@ -21,6 +21,19 @@
     },
     {
       "rank": 2,
+      "id": 1034,
+      "name": "מכבי ת\"א",
+      "played": 5,
+      "wins": 4,
+      "draws": 1,
+      "losses": 0,
+      "goalsFor": 37,
+      "goalsAgainst": 6,
+      "difference": 31,
+      "points": 13
+    },
+    {
+      "rank": 3,
       "id": 2134,
       "name": "הפועל ת\"א \"איתי תמיר\"",
       "played": 5,
@@ -33,7 +46,7 @@
       "points": 12
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": 6248,
       "name": "הפועל ב\"ש לבן",
       "played": 5,
@@ -46,7 +59,7 @@
       "points": 12
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": 1850,
       "name": "מכבי חיפה \"שמואל\"",
       "played": 5,
@@ -59,7 +72,7 @@
       "points": 12
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": 4666,
       "name": "בני יהודה ת'א",
       "played": 5,
@@ -72,7 +85,7 @@
       "points": 12
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": 4895,
       "name": "הפועל ר\"ג דרום",
       "played": 5,
@@ -85,7 +98,7 @@
       "points": 12
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": 1243,
       "name": "מ.ס. אשדוד סילבן",
       "played": 5,
@@ -96,19 +109,6 @@
       "goalsAgainst": 7,
       "difference": 5,
       "points": 12
-    },
-    {
-      "rank": 8,
-      "id": 1034,
-      "name": "מכבי ת\"א",
-      "played": 4,
-      "wins": 3,
-      "draws": 1,
-      "losses": 0,
-      "goalsFor": 30,
-      "goalsAgainst": 5,
-      "difference": 25,
-      "points": 10
     },
     {
       "rank": 9,
@@ -216,19 +216,6 @@
     },
     {
       "rank": 17,
-      "id": 5874,
-      "name": "הפועל הרצליה עירוני \"צו פיוס\"",
-      "played": 3,
-      "wins": 1,
-      "draws": 0,
-      "losses": 2,
-      "goalsFor": 6,
-      "goalsAgainst": 8,
-      "difference": -2,
-      "points": 3
-    },
-    {
-      "rank": 18,
       "id": 4912,
       "name": "מ.ס. קדימה צורן \"צו פיוס\"",
       "played": 4,
@@ -241,7 +228,7 @@
       "points": 3
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": 8138,
       "name": "ה.מ יהודה ד' \"צו פיוס\"",
       "played": 4,
@@ -251,6 +238,19 @@
       "goalsFor": 8,
       "goalsAgainst": 15,
       "difference": -7,
+      "points": 3
+    },
+    {
+      "rank": 19,
+      "id": 5874,
+      "name": "הפועל הרצליה עירוני \"צו פיוס\"",
+      "played": 4,
+      "wins": 1,
+      "draws": 0,
+      "losses": 3,
+      "goalsFor": 7,
+      "goalsAgainst": 15,
+      "difference": -8,
       "points": 3
     },
     {
@@ -1378,9 +1378,9 @@
         "id": 1034,
         "name": "מכבי ת\"א"
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 1,
+      "awayGoals": 7
     },
     {
       "id": "6acc331c9878872a9639ec3a",
