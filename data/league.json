@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-12-02T01:35:08.532Z",
+  "updatedAt": "2026-12-03T00:01:06.263Z",
   "standings": [
     {
       "rank": 1,
@@ -1419,24 +1419,6 @@
       "awayGoals": null
     },
     {
-      "id": "6acc331c9878872a9639ec4c",
-      "round": 6,
-      "date": "2026-12-05",
-      "time": null,
-      "kickoffAt": null,
-      "home": {
-        "id": 5541,
-        "name": "מכבי עמישב פ\"ת \"צו פיוס\""
-      },
-      "away": {
-        "id": 2930,
-        "name": "הפ' ירושלים מזרח"
-      },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": "6acc331c9878872a9639ec4e",
       "round": 6,
       "date": "2026-12-05",
@@ -1521,6 +1503,24 @@
       "away": {
         "id": 4912,
         "name": "מ.ס. קדימה צורן \"צו פיוס\""
+      },
+      "finished": false,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "6acc331c9878872a9639ec4c",
+      "round": 6,
+      "date": "2026-12-05",
+      "time": "18:40",
+      "kickoffAt": "2026-12-05T16:40:00.000Z",
+      "home": {
+        "id": 5541,
+        "name": "מכבי עמישב פ\"ת \"צו פיוס\""
+      },
+      "away": {
+        "id": 2930,
+        "name": "הפ' ירושלים מזרח"
       },
       "finished": false,
       "homeGoals": null,
