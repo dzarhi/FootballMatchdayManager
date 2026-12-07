@@ -21,14 +21,16 @@ async function loadLeague() {
     if (!response.ok) throw new Error('League data unavailable');
     const league = await response.json();
     const updated = new Date(league.updatedAt);
+    const checked = new Date(league.checkedAt ?? league.updatedAt);
     if (league.season !== '2026/27' || league.teamId !== 1243
       || !Array.isArray(league.standings) || league.standings.length !== 24
-      || !Array.isArray(league.results) || !Number.isFinite(updated.getTime())) {
+      || !Array.isArray(league.results) || !Number.isFinite(updated.getTime()) || !Number.isFinite(checked.getTime())) {
       throw new Error('Invalid league data');
     }
-    document.getElementById('league-updated').textContent = `עודכן: ${updated.toLocaleString('he-IL', {
+    const formatTime = date => date.toLocaleString('he-IL', {
       timeZone: 'Asia/Jerusalem', dateStyle: 'short', timeStyle: 'short'
-    })}`;
+    });
+    document.getElementById('league-updated').textContent = `נבדק מול וולה: ${formatTime(checked)}`;
     if (document.getElementById('league-rows')) renderStandings(league);
     const selector = document.getElementById('league-round');
     if (selector) {
@@ -41,9 +43,12 @@ async function loadLeague() {
       selector.addEventListener('change', () => renderLeagueResults(league, Number(selector.value)));
       renderLeagueResults(league, Number(selector.value));
     }
-    const stale = Date.now() - updated.getTime() > 24 * 60 * 60 * 1000;
-    status.textContent = stale ? 'הנתונים לא עודכנו ב־24 השעות האחרונות.' : '';
-    status.hidden = !stale;
+    const stale = Date.now() - checked.getTime() > 24 * 60 * 60 * 1000;
+    status.textContent = [
+      league.checkedAt ? `וולה החזיר מחזור חלקי. מוצגים נתוני הסנכרון המלא מ־${formatTime(updated)}.` : '',
+      stale ? 'לא בוצעה בדיקה מול וולה ב־24 השעות האחרונות.' : ''
+    ].filter(Boolean).join(' ');
+    status.hidden = !status.textContent;
   } catch {
     status.textContent = 'נתוני הליגה אינם זמינים כרגע. ניתן לצפות בהם בקישור למקור.';
     status.hidden = false;

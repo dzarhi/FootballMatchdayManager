@@ -215,6 +215,7 @@ test('stale data is marked and external names are rendered as text', async () =>
   const page = await newPage();
   const snapshot = JSON.parse(await readFile(join(root, 'data/league.json'), 'utf8'));
   snapshot.updatedAt = new Date(Date.now() - 48 * 60 * 60 * 1000).toISOString();
+  delete snapshot.checkedAt;
   snapshot.standings[0].name = '<img src=x onerror="alert(1)">';
   await page.route('**/data/league.json*', route => route.fulfill({ json: snapshot }));
   await page.goto(`${baseUrl}/standings.html`);
@@ -223,5 +224,13 @@ test('stale data is marked and external names are rendered as text', async () =>
   assert.match(await page.locator('#league-status').innerText(), /24/);
   assert.equal(await page.locator('#league-rows img').count(), 0);
   assert.equal(await page.locator('#league-rows th').first().innerText(), snapshot.standings[0].name);
+  snapshot.checkedAt = new Date().toISOString();
+  await page.reload();
+  await page.locator('#league-table-wrap').waitFor({ state: 'visible' });
+  const format = date => new Date(date).toLocaleString('he-IL', {
+    timeZone: 'Asia/Jerusalem', dateStyle: 'short', timeStyle: 'short'
+  });
+  assert.equal(await page.locator('#league-updated').innerText(), `נבדק מול וולה: ${format(snapshot.checkedAt)}`);
+  assert.ok((await page.locator('#league-status').innerText()).includes(format(snapshot.updatedAt)));
   await page.context().close();
 });

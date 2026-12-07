@@ -1,7 +1,7 @@
 import { readFile, writeFile, rename, rm } from 'node:fs/promises';
 import { chromium } from 'playwright';
 import { LEAGUE_ID, SOURCE_URL, TEAM_ID, SEASON_ID, ROUND_COUNT, normalizeRound, normalizeStandings,
-  validateSnapshot, mergeResults } from './vole.mjs';
+  validateSnapshot, mergeResults, PartialRoundError } from './vole.mjs';
 
 async function readJson(path, optional = false) {
   try { return JSON.parse(await readFile(path, 'utf8')); }
@@ -96,8 +96,21 @@ async function main() {
   const matchesPath = new URL('../data/matches.json', import.meta.url);
   const snapshotPath = new URL('../data/league.json', import.meta.url);
   const originalText = await readFile(matchesPath, 'utf8');
-  const snapshot = await collect();
   const previous = await readJson(snapshotPath, true);
+  let snapshot;
+  try {
+    snapshot = await collect();
+  } catch (error) {
+    if (!(error instanceof PartialRoundError) || previous?.seasonId !== SEASON_ID
+      || previous.teamId !== TEAM_ID || checkOnly) throw error;
+    console.warn(`${error.message}; retaining the last complete snapshot and recording the source check only`);
+    const temp = new URL('../data/league.json.tmp', import.meta.url);
+    try {
+      await writeFile(temp, JSON.stringify({ ...previous, checkedAt: new Date().toISOString() }, null, 2) + '\n');
+      await rename(temp, snapshotPath);
+    } finally { await rm(temp, { force: true }); }
+    return;
+  }
   if (previous?.seasonId === SEASON_ID) {
     const currentFinalIds = new Set(snapshot.results.filter(game => game.finished).map(game => game.id));
     if (previous.results.some(game => game.finished && !currentFinalIds.has(game.id))) {

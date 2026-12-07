@@ -20,10 +20,20 @@ export function normalizeTeam(team) {
   return { id: team.provider.id, name: team.provider.name.trim() };
 }
 
+export class PartialRoundError extends Error {}
+
 export function normalizeRound(payload, roundNumber) {
   requireValue(payload?.league?.id === LEAGUE_ID, 'Unexpected league');
   requireValue(payload.league.round?.number === roundNumber, 'Unexpected round');
   const expectedIds = payload.league.round.games;
+  if (Array.isArray(expectedIds) && expectedIds.length > 0 && expectedIds.length < 12
+    && new Set(expectedIds).size === expectedIds.length && Array.isArray(payload.games)
+    && payload.games.length === expectedIds.length
+    && expectedIds.every(id => typeof id === 'string' && payload.games.some(game =>
+      game?._id === id && game.season_id === SEASON_ID && game.league_id?.includes(LEAGUE_ID)
+      && game.round?.number === roundNumber - 1 && game.round.type === 'regular'))) {
+    throw new PartialRoundError(`Incomplete round manifest: round ${roundNumber} contains ${expectedIds.length}/12 games`);
+  }
   requireValue(Array.isArray(expectedIds) && expectedIds.length === 12
     && new Set(expectedIds).size === 12, 'Incomplete round manifest');
   requireValue(Array.isArray(payload.games) && payload.games.length === expectedIds.length,
