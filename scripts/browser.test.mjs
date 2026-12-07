@@ -66,7 +66,7 @@ test('league table and round results work on desktop and mobile without page ove
   });
   for (const [name, viewport] of [['desktop', { width: 1280, height: 900 }], ['mobile', { width: 390, height: 844 }]]) {
     const page = await newPage(viewport);
-    await page.route('**/data/league.json', route => route.fulfill({ json: snapshot }));
+    await page.route('**/data/league.json*', route => route.fulfill({ json: snapshot }));
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     await page.goto(`${baseUrl}/index.html`);
@@ -142,7 +142,7 @@ test('league results default to the latest round with results, or round 1 withou
   ]) {
     const selectableRound = Math.min(7, Math.max(1, ...results.map(result => result.round)));
     const page = await newPage();
-    await page.route('**/data/league.json', route => route.fulfill({ json: { ...snapshot, results } }));
+    await page.route('**/data/league.json*', route => route.fulfill({ json: { ...snapshot, results } }));
     await page.goto(`${baseUrl}/index.html`);
     await page.locator('a[href="results.html"]').click();
     await page.waitForFunction(() => !document.getElementById('league-round').disabled);
@@ -158,7 +158,7 @@ test('league results default to the latest round with results, or round 1 withou
 
 test('league loading failure does not break existing team statistics', async () => {
   const page = await newPage();
-  await page.route('**/data/league.json', route => route.fulfill({ status: 404, body: '' }));
+  await page.route('**/data/league.json*', route => route.fulfill({ status: 404, body: '' }));
   await page.goto(`${baseUrl}/stats.html`);
   await page.locator('#summary-stats .stat-item').first().waitFor();
   assert.equal(await page.locator('#summary-stats .stat-item').count(), 7);
@@ -216,7 +216,7 @@ test('stale data is marked and external names are rendered as text', async () =>
   const snapshot = JSON.parse(await readFile(join(root, 'data/league.json'), 'utf8'));
   snapshot.updatedAt = new Date(Date.now() - 48 * 60 * 60 * 1000).toISOString();
   snapshot.standings[0].name = '<img src=x onerror="alert(1)">';
-  await page.route('**/data/league.json', route => route.fulfill({ json: snapshot }));
+  await page.route('**/data/league.json*', route => route.fulfill({ json: snapshot }));
   await page.goto(`${baseUrl}/standings.html`);
   await page.locator('#league-table-wrap').waitFor({ state: 'visible' });
   assert.equal(await page.locator('#league-status').isVisible(), true);
