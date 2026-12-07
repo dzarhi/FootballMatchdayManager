@@ -67,7 +67,7 @@ function wazeLink(address) {
 }
 
 async function loadMatches() {
-  const res = await fetch('data/matches.json', { cache: 'no-store' });
+  const res = await fetch(`data/matches.json?v=${Date.now()}`, { cache: 'no-store' });
   if (!res.ok) throw new Error('שגיאה בטעינת נתוני המשחקים');
   return res.json();
 }

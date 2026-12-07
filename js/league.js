@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
 async function loadLeague() {
   const status = document.getElementById('league-status');
   try {
-    const response = await fetch('data/league.json', { cache: 'no-store' });
+    const response = await fetch(`data/league.json?v=${Date.now()}`, { cache: 'no-store' });
     if (!response.ok) throw new Error('League data unavailable');
     const league = await response.json();
     const updated = new Date(league.updatedAt);
