@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-12-14T11:16:58.840Z",
+  "updatedAt": "2026-12-14T22:03:43.963Z",
   "standings": [
     {
       "rank": 1,
@@ -1689,24 +1689,6 @@
       "awayGoals": null
     },
     {
-      "id": "6acc331c9878872a9639ec64",
-      "round": 7,
-      "date": "2026-12-19",
-      "time": null,
-      "kickoffAt": null,
-      "home": {
-        "id": 3204,
-        "name": "מ.כ. מכבי אשקלון \"צו פיוס\""
-      },
-      "away": {
-        "id": 1851,
-        "name": "מכבי נתניה 1"
-      },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": "6acc331c9878872a9639ec66",
       "round": 7,
       "date": "2026-12-19",
@@ -1827,6 +1809,24 @@
       "away": {
         "id": 2849,
         "name": "הפועל כפ\"ס אור"
+      },
+      "finished": false,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "6acc331c9878872a9639ec64",
+      "round": 7,
+      "date": "2026-12-19",
+      "time": "20:30",
+      "kickoffAt": "2026-12-19T18:30:00.000Z",
+      "home": {
+        "id": 3204,
+        "name": "מ.כ. מכבי אשקלון \"צו פיוס\""
+      },
+      "away": {
+        "id": 1851,
+        "name": "מכבי נתניה 1"
       },
       "finished": false,
       "homeGoals": null,
