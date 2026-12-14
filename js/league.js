@@ -44,8 +44,11 @@ async function loadLeague() {
       renderLeagueResults(league, Number(selector.value));
     }
     const stale = Date.now() - checked.getTime() > 24 * 60 * 60 * 1000;
+    const partialRounds = Array.isArray(league.partialRounds) ? league.partialRounds : [];
     status.textContent = [
-      league.checkedAt ? `וולה החזיר מחזור חלקי. מוצגים נתוני הסנכרון המלא מ־${formatTime(updated)}.` : '',
+      partialRounds.length
+        ? `וולה החזיר נתונים חלקיים במחזורים ${partialRounds.join(', ')}. המשחקים החסרים נשמרו מהסנכרון הקודם; עודכן ${formatTime(updated)}.`
+        : league.checkedAt ? `וולה החזיר מחזור חלקי. מוצגים נתוני הסנכרון המלא מ־${formatTime(updated)}.` : '',
       stale ? 'לא בוצעה בדיקה מול וולה ב־24 השעות האחרונות.' : ''
     ].filter(Boolean).join(' ');
     status.hidden = !status.textContent;

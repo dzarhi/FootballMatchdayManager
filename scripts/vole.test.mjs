@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { LEAGUE_ID, ROUND_COUNT, SEASON_ID, TEAM_ID, normalizeRound, normalizeStandings, validateSnapshot, mergeResults } from './vole.mjs';
+import { LEAGUE_ID, ROUND_COUNT, SEASON_ID, TEAM_ID, normalizeRound, normalizeStandings, validateSnapshot, mergeResults,
+  mergePartialRound, PartialRoundError } from './vole.mjs';
 
 function roundFixture() {
   const games = Array.from({ length: 12 }, (_, index) => ({
@@ -56,6 +57,38 @@ test('rejects partial, duplicate, malformed and wrong-season responses', () => {
     mutate(payload);
     assert.throws(() => normalizeRound(payload, 1));
   }
+});
+
+test('merges a validated partial round with unchanged scheduled games from the previous snapshot', () => {
+  const previousPayload = roundFixture();
+  previousPayload.games.forEach(game => { game.is_finished = false; });
+  const previous = normalizeRound(previousPayload, 1);
+  const payload = roundFixture();
+  payload.league.round.games = payload.league.round.games.slice(0, 2);
+  payload.games = payload.games.slice(0, 2);
+  payload.games[0].home.goals = 3;
+  const current = normalizeRound(payload, 1, { allowPartial: true });
+  assert.throws(() => normalizeRound(payload, 1), PartialRoundError);
+
+  const merged = mergePartialRound(current, previous, 1);
+  assert.equal(merged.length, 12);
+  assert.equal(merged[0].homeGoals, 3);
+  assert.equal(merged[1].id, previous[1].id);
+  assert.deepEqual(mergePartialRound(previous, [], 1), previous);
+});
+
+test('rejects unsafe completion of a partial round', () => {
+  const previous = normalizeRound(roundFixture(), 1);
+  const payload = roundFixture();
+  payload.league.round.games = payload.league.round.games.slice(0, 2);
+  payload.games = payload.games.slice(0, 2);
+  const current = normalizeRound(payload, 1, { allowPartial: true });
+
+  assert.throws(() => mergePartialRound(current, previous.slice(0, 11), 1), PartialRoundError);
+  assert.throws(() => mergePartialRound([{ ...current[0], id: 'unknown-game' }, current[1]], previous, 1),
+    PartialRoundError);
+  assert.throws(() => mergePartialRound(current, previous.map((game, index) =>
+    index === 2 ? { ...game, finished: true } : game), 1), PartialRoundError);
 });
 
 test('syncs Vole date and time and fills blank scores without changing metadata or non-league games', () => {

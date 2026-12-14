@@ -234,3 +234,15 @@ test('stale data is marked and external names are rendered as text', async () =>
   assert.ok((await page.locator('#league-status').innerText()).includes(format(snapshot.updatedAt)));
   await page.context().close();
 });
+
+test('partial Vole rounds are clearly marked when earlier fixtures are retained', async () => {
+  const page = await newPage();
+  const snapshot = JSON.parse(await readFile(join(root, 'data/league.json'), 'utf8'));
+  snapshot.partialRounds = [6];
+  await page.route('**/data/league.json*', route => route.fulfill({ json: snapshot }));
+  await page.goto(`${baseUrl}/standings.html`);
+  await page.locator('#league-table-wrap').waitFor({ state: 'visible' });
+  assert.match(await page.locator('#league-status').innerText(), /מחזורים 6/);
+  assert.match(await page.locator('#league-status').innerText(), /המשחקים החסרים נשמרו/);
+  await page.context().close();
+});

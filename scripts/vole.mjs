@@ -22,20 +22,21 @@ export function normalizeTeam(team) {
 
 export class PartialRoundError extends Error {}
 
-export function normalizeRound(payload, roundNumber) {
+export function normalizeRound(payload, roundNumber, { allowPartial = false } = {}) {
   requireValue(payload?.league?.id === LEAGUE_ID, 'Unexpected league');
   requireValue(payload.league.round?.number === roundNumber, 'Unexpected round');
   const expectedIds = payload.league.round.games;
-  if (Array.isArray(expectedIds) && expectedIds.length > 0 && expectedIds.length < 12
+  const isPartial = Array.isArray(expectedIds) && expectedIds.length > 0 && expectedIds.length < 12
     && new Set(expectedIds).size === expectedIds.length && Array.isArray(payload.games)
     && payload.games.length === expectedIds.length
     && expectedIds.every(id => typeof id === 'string' && payload.games.some(game =>
       game?._id === id && game.season_id === SEASON_ID && game.league_id?.includes(LEAGUE_ID)
-      && game.round?.number === roundNumber - 1 && game.round.type === 'regular'))) {
+      && game.round?.number === roundNumber - 1 && game.round.type === 'regular'));
+  if (isPartial && !allowPartial) {
     throw new PartialRoundError(`Incomplete round manifest: round ${roundNumber} contains ${expectedIds.length}/12 games`);
   }
-  requireValue(Array.isArray(expectedIds) && expectedIds.length === 12
-    && new Set(expectedIds).size === 12, 'Incomplete round manifest');
+  requireValue(Array.isArray(expectedIds) && (expectedIds.length === 12 || (allowPartial && isPartial))
+    && new Set(expectedIds).size === expectedIds.length, 'Incomplete round manifest');
   requireValue(Array.isArray(payload.games) && payload.games.length === expectedIds.length,
     'Incomplete round games');
   const gameIds = new Set();
@@ -74,8 +75,33 @@ export function normalizeRound(payload, roundNumber) {
       awayGoals: game.is_finished ? game.away.goals : null
     };
   });
-  requireValue(teamIds.has(TEAM_ID), 'Our team is missing');
+  if (!isPartial) requireValue(teamIds.has(TEAM_ID), 'Our team is missing');
   return games;
+}
+
+export function mergePartialRound(games, previousGames, roundNumber) {
+  if (games.length === 12) return games;
+
+  const previous = previousGames.filter(game => game.round === roundNumber);
+  const previousById = new Map(previous.map(game => [game.id, game]));
+  const currentById = new Map(games.map(game => [game.id, game]));
+  if (previous.length !== 12 || previousById.size !== 12
+    || games.some(game => !previousById.has(game.id))) {
+    throw new PartialRoundError(`Cannot safely complete partial round ${roundNumber} from the previous snapshot`);
+  }
+
+  for (const game of games) {
+    const oldGame = previousById.get(game.id);
+    if (game.home.id !== oldGame.home.id || game.away.id !== oldGame.away.id) {
+      throw new PartialRoundError(`Teams changed for game ${game.id} in partial round ${roundNumber}`);
+    }
+  }
+
+  const missing = previous.filter(game => !currentById.has(game.id));
+  if (missing.some(game => game.finished)) {
+    throw new PartialRoundError(`A final game disappeared from partial round ${roundNumber}`);
+  }
+  return previous.map(game => currentById.get(game.id) ?? game);
 }
 
 export function normalizeStandings(rows, teams) {

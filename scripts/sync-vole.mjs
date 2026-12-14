@@ -1,14 +1,14 @@
 import { readFile, writeFile, rename, rm } from 'node:fs/promises';
 import { chromium } from 'playwright';
 import { LEAGUE_ID, SOURCE_URL, TEAM_ID, SEASON_ID, ROUND_COUNT, normalizeRound, normalizeStandings,
-  validateSnapshot, mergeResults, PartialRoundError } from './vole.mjs';
+  validateSnapshot, mergeResults, mergePartialRound, PartialRoundError } from './vole.mjs';
 
 async function readJson(path, optional = false) {
   try { return JSON.parse(await readFile(path, 'utf8')); }
   catch (error) { if (optional && error.code === 'ENOENT') return null; throw error; }
 }
 
-async function collect() {
+async function collect(previous) {
   // Chromium ignores HTTP(S)_PROXY env vars; pass them explicitly so the sync
   // works behind corporate proxies. Unset in CI, where no proxy is needed.
   const proxyServer = process.env.HTTPS_PROXY || process.env.https_proxy
@@ -65,11 +65,16 @@ async function collect() {
       throw new Error('League structure changed; review before syncing');
     }
     const currentRound = initial.league.round.number;
-    const currentGames = normalizeRound(initial, currentRound);
+    const previousGames = previous?.seasonId === SEASON_ID && previous.teamId === TEAM_ID
+      ? previous.results : [];
+    const partialRounds = [];
+    const currentRoundGames = normalizeRound(initial, currentRound, { allowPartial: true });
+    if (currentRoundGames.length < 12) partialRounds.push(currentRound);
+    const currentGames = mergePartialRound(currentRoundGames, previousGames, currentRound);
     const rows = await page.getByRole('table').locator('tbody tr').evaluateAll(elements =>
       elements.map(row => Array.from(row.querySelectorAll('td')).map(cell => cell.textContent.trim())));
-    const teams = initial.games.flatMap(game => [game.home.team, game.away.team]);
-    const standings = normalizeStandings(rows, teams);
+    let teams = initial.games.length === 12
+      ? initial.games.flatMap(game => [game.home.team, game.away.team]) : null;
     const games = [];
     for (let round = 1; round <= ROUND_COUNT; round += 1) {
       if (round === currentRound) { games.push(...currentGames); continue; }
@@ -80,13 +85,25 @@ async function collect() {
         if (!response.ok) throw new Error(`Round ${roundIndex + 1}: HTTP ${response.status}`);
         return response.json();
       }, round - 1);
-      games.push(...normalizeRound(payload, round));
+      const roundGames = normalizeRound(payload, round, { allowPartial: true });
+      if (roundGames.length < 12) partialRounds.push(round);
+      if (!teams && roundGames.length === 12) {
+        teams = payload.games.flatMap(game => [game.home.team, game.away.team]);
+      }
+      games.push(...mergePartialRound(roundGames, previousGames, round));
     }
-    validateSnapshot(standings, games);
+    if (!teams) throw new PartialRoundError('No complete round available to identify league teams');
+    const standings = normalizeStandings(rows, teams);
+    try {
+      validateSnapshot(standings, games);
+    } catch (error) {
+      if (!partialRounds.length) throw error;
+      throw new PartialRoundError(`Partial source rounds could not be reconciled: ${error.message}`);
+    }
     return {
       source: SOURCE_URL, season: '2026/27', seasonId: SEASON_ID, teamId: TEAM_ID,
       leagueName: initial.league.name, updatedAt: new Date().toISOString(),
-      standings, results: games
+      standings, results: games, partialRounds
     };
   } finally { await browser.close(); }
 }
@@ -99,7 +116,7 @@ async function main() {
   const previous = await readJson(snapshotPath, true);
   let snapshot;
   try {
-    snapshot = await collect();
+    snapshot = await collect(previous);
   } catch (error) {
     if (!(error instanceof PartialRoundError) || previous?.seasonId !== SEASON_ID
       || previous.teamId !== TEAM_ID || checkOnly) throw error;
