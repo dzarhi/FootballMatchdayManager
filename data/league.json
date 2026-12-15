@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-12-14T22:03:43.963Z",
+  "updatedAt": "2026-12-15T16:29:27.763Z",
   "standings": [
     {
       "rank": 1,
@@ -1635,18 +1635,18 @@
       "awayGoals": null
     },
     {
-      "id": "6acc331c9878872a9639ec5c",
+      "id": "6acc331c9878872a9639ec66",
       "round": 7,
-      "date": "2026-12-19",
-      "time": null,
-      "kickoffAt": null,
+      "date": "2026-12-18",
+      "time": "13:30",
+      "kickoffAt": "2026-12-18T11:30:00.000Z",
       "home": {
-        "id": 2134,
-        "name": "הפועל ת\"א \"איתי תמיר\""
+        "id": 5233,
+        "name": "ס. נס ציונה"
       },
       "away": {
-        "id": 1034,
-        "name": "מכבי ת\"א"
+        "id": 8138,
+        "name": "ה.מ יהודה ד' \"צו פיוס\""
       },
       "finished": false,
       "homeGoals": null,
@@ -1665,42 +1665,6 @@
       "away": {
         "id": 5874,
         "name": "הפועל הרצליה עירוני \"צו פיוס\""
-      },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": "6acc331c9878872a9639ec62",
-      "round": 7,
-      "date": "2026-12-19",
-      "time": null,
-      "kickoffAt": null,
-      "home": {
-        "id": 4912,
-        "name": "מ.ס. קדימה צורן \"צו פיוס\""
-      },
-      "away": {
-        "id": 3377,
-        "name": "בית\"ר י-ם \"צו פיוס\""
-      },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": "6acc331c9878872a9639ec66",
-      "round": 7,
-      "date": "2026-12-19",
-      "time": null,
-      "kickoffAt": null,
-      "home": {
-        "id": 5233,
-        "name": "ס. נס ציונה"
-      },
-      "away": {
-        "id": 8138,
-        "name": "ה.מ יהודה ד' \"צו פיוס\""
       },
       "finished": false,
       "homeGoals": null,
@@ -1779,6 +1743,24 @@
       "awayGoals": null
     },
     {
+      "id": "6acc331c9878872a9639ec5c",
+      "round": 7,
+      "date": "2026-12-19",
+      "time": "09:00",
+      "kickoffAt": "2026-12-19T07:00:00.000Z",
+      "home": {
+        "id": 2134,
+        "name": "הפועל ת\"א \"איתי תמיר\""
+      },
+      "away": {
+        "id": 1034,
+        "name": "מכבי ת\"א"
+      },
+      "finished": false,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
       "id": "6acc331c9878872a9639ec6b",
       "round": 7,
       "date": "2026-12-19",
@@ -1791,6 +1773,24 @@
       "away": {
         "id": 6248,
         "name": "הפועל ב\"ש לבן"
+      },
+      "finished": false,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "6acc331c9878872a9639ec64",
+      "round": 7,
+      "date": "2026-12-19",
+      "time": "19:00",
+      "kickoffAt": "2026-12-19T17:00:00.000Z",
+      "home": {
+        "id": 3204,
+        "name": "מ.כ. מכבי אשקלון \"צו פיוס\""
+      },
+      "away": {
+        "id": 1851,
+        "name": "מכבי נתניה 1"
       },
       "finished": false,
       "homeGoals": null,
@@ -1815,18 +1815,18 @@
       "awayGoals": null
     },
     {
-      "id": "6acc331c9878872a9639ec64",
+      "id": "6acc331c9878872a9639ec62",
       "round": 7,
-      "date": "2026-12-19",
-      "time": "20:30",
-      "kickoffAt": "2026-12-19T18:30:00.000Z",
+      "date": "2026-12-29",
+      "time": "20:00",
+      "kickoffAt": "2026-12-29T18:00:00.000Z",
       "home": {
-        "id": 3204,
-        "name": "מ.כ. מכבי אשקלון \"צו פיוס\""
+        "id": 4912,
+        "name": "מ.ס. קדימה צורן \"צו פיוס\""
       },
       "away": {
-        "id": 1851,
-        "name": "מכבי נתניה 1"
+        "id": 3377,
+        "name": "בית\"ר י-ם \"צו פיוס\""
       },
       "finished": false,
       "homeGoals": null,
