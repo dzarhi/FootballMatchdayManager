@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-12-15T16:29:27.763Z",
+  "updatedAt": "2026-12-16T07:54:30.336Z",
   "standings": [
     {
       "rank": 1,
@@ -1653,24 +1653,6 @@
       "awayGoals": null
     },
     {
-      "id": "6acc331c9878872a9639ec5e",
-      "round": 7,
-      "date": "2026-12-19",
-      "time": null,
-      "kickoffAt": null,
-      "home": {
-        "id": 1850,
-        "name": "מכבי חיפה \"שמואל\""
-      },
-      "away": {
-        "id": 5874,
-        "name": "הפועל הרצליה עירוני \"צו פיוס\""
-      },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": "6acc331c9878872a9639ec6c",
       "round": 7,
       "date": "2026-12-19",
@@ -1809,6 +1791,24 @@
       "away": {
         "id": 2849,
         "name": "הפועל כפ\"ס אור"
+      },
+      "finished": false,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "6acc331c9878872a9639ec5e",
+      "round": 7,
+      "date": "2026-12-20",
+      "time": "18:30",
+      "kickoffAt": "2026-12-20T16:30:00.000Z",
+      "home": {
+        "id": 1850,
+        "name": "מכבי חיפה \"שמואל\""
+      },
+      "away": {
+        "id": 5874,
+        "name": "הפועל הרצליה עירוני \"צו פיוס\""
       },
       "finished": false,
       "homeGoals": null,
