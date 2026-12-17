@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-12-16T18:43:26.901Z",
+  "updatedAt": "2026-12-17T00:47:16.307Z",
   "standings": [
     {
       "rank": 1,
@@ -47,6 +47,19 @@
     },
     {
       "rank": 4,
+      "id": 2866,
+      "name": "הפועל רעננה",
+      "played": 6,
+      "wins": 4,
+      "draws": 1,
+      "losses": 1,
+      "goalsFor": 13,
+      "goalsAgainst": 12,
+      "difference": 1,
+      "points": 13
+    },
+    {
+      "rank": 5,
       "id": 2134,
       "name": "הפועל ת\"א \"איתי תמיר\"",
       "played": 5,
@@ -59,7 +72,7 @@
       "points": 12
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": 6248,
       "name": "הפועל ב\"ש לבן",
       "played": 5,
@@ -72,7 +85,7 @@
       "points": 12
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": 4666,
       "name": "בני יהודה ת'א",
       "played": 5,
@@ -85,7 +98,7 @@
       "points": 12
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": 4895,
       "name": "הפועל ר\"ג דרום",
       "played": 5,
@@ -98,7 +111,7 @@
       "points": 12
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": 1243,
       "name": "מ.ס. אשדוד סילבן",
       "played": 5,
@@ -109,19 +122,6 @@
       "goalsAgainst": 7,
       "difference": 5,
       "points": 12
-    },
-    {
-      "rank": 9,
-      "id": 2866,
-      "name": "הפועל רעננה",
-      "played": 5,
-      "wins": 3,
-      "draws": 1,
-      "losses": 1,
-      "goalsFor": 9,
-      "goalsAgainst": 12,
-      "difference": -3,
-      "points": 10
     },
     {
       "rank": 10,
@@ -296,13 +296,13 @@
       "rank": 23,
       "id": 1515,
       "name": "מכבי ב\"ש \"צו פיוס\"",
-      "played": 5,
+      "played": 6,
       "wins": 0,
       "draws": 0,
-      "losses": 5,
+      "losses": 6,
       "goalsFor": 4,
-      "goalsAgainst": 32,
-      "difference": -28,
+      "goalsAgainst": 36,
+      "difference": -32,
       "points": 0
     },
     {
@@ -1612,9 +1612,9 @@
         "id": 2866,
         "name": "הפועל רעננה"
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 0,
+      "awayGoals": 4
     },
     {
       "id": "6acc331c9878872a9639ec5f",
