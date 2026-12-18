@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-12-18T10:58:35.483Z",
+  "updatedAt": "2026-12-18T16:34:19.803Z",
   "standings": [
     {
       "rank": 1,
@@ -34,6 +34,19 @@
     },
     {
       "rank": 3,
+      "id": 2866,
+      "name": "הפועל רעננה",
+      "played": 7,
+      "wins": 4,
+      "draws": 2,
+      "losses": 1,
+      "goalsFor": 14,
+      "goalsAgainst": 13,
+      "difference": 1,
+      "points": 14
+    },
+    {
+      "rank": 4,
       "id": 1034,
       "name": "מכבי ת\"א",
       "played": 5,
@@ -43,19 +56,6 @@
       "goalsFor": 37,
       "goalsAgainst": 6,
       "difference": 31,
-      "points": 13
-    },
-    {
-      "rank": 4,
-      "id": 2866,
-      "name": "הפועל רעננה",
-      "played": 6,
-      "wins": 4,
-      "draws": 1,
-      "losses": 1,
-      "goalsFor": 13,
-      "goalsAgainst": 12,
-      "difference": 1,
       "points": 13
     },
     {
@@ -138,6 +138,19 @@
     },
     {
       "rank": 11,
+      "id": 5541,
+      "name": "מכבי עמישב פ\"ת \"צו פיוס\"",
+      "played": 6,
+      "wins": 2,
+      "draws": 1,
+      "losses": 3,
+      "goalsFor": 17,
+      "goalsAgainst": 12,
+      "difference": 5,
+      "points": 7
+    },
+    {
+      "rank": 12,
       "id": 2254,
       "name": "הפועל ראשל\"צ",
       "played": 5,
@@ -150,7 +163,7 @@
       "points": 7
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": 2849,
       "name": "הפועל כפ\"ס אור",
       "played": 5,
@@ -163,7 +176,7 @@
       "points": 7
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": 1851,
       "name": "מכבי נתניה 1",
       "played": 5,
@@ -173,19 +186,6 @@
       "goalsFor": 15,
       "goalsAgainst": 8,
       "difference": 7,
-      "points": 6
-    },
-    {
-      "rank": 14,
-      "id": 5541,
-      "name": "מכבי עמישב פ\"ת \"צו פיוס\"",
-      "played": 5,
-      "wins": 2,
-      "draws": 0,
-      "losses": 3,
-      "goalsFor": 16,
-      "goalsAgainst": 11,
-      "difference": 5,
       "points": 6
     },
     {
@@ -216,6 +216,19 @@
     },
     {
       "rank": 17,
+      "id": 8138,
+      "name": "ה.מ יהודה ד' \"צו פיוס\"",
+      "played": 5,
+      "wins": 1,
+      "draws": 1,
+      "losses": 3,
+      "goalsFor": 11,
+      "goalsAgainst": 18,
+      "difference": -7,
+      "points": 4
+    },
+    {
+      "rank": 18,
       "id": 5874,
       "name": "הפועל הרצליה עירוני \"צו פיוס\"",
       "played": 5,
@@ -228,7 +241,7 @@
       "points": 4
     },
     {
-      "rank": 18,
+      "rank": 19,
       "id": 3377,
       "name": "בית\"ר י-ם \"צו פיוס\"",
       "played": 5,
@@ -241,7 +254,20 @@
       "points": 4
     },
     {
-      "rank": 19,
+      "rank": 20,
+      "id": 5233,
+      "name": "ס. נס ציונה",
+      "played": 6,
+      "wins": 1,
+      "draws": 1,
+      "losses": 4,
+      "goalsFor": 16,
+      "goalsAgainst": 29,
+      "difference": -13,
+      "points": 4
+    },
+    {
+      "rank": 21,
       "id": 4912,
       "name": "מ.ס. קדימה צורן \"צו פיוס\"",
       "played": 4,
@@ -251,32 +277,6 @@
       "goalsFor": 6,
       "goalsAgainst": 10,
       "difference": -4,
-      "points": 3
-    },
-    {
-      "rank": 20,
-      "id": 8138,
-      "name": "ה.מ יהודה ד' \"צו פיוס\"",
-      "played": 4,
-      "wins": 1,
-      "draws": 0,
-      "losses": 3,
-      "goalsFor": 8,
-      "goalsAgainst": 15,
-      "difference": -7,
-      "points": 3
-    },
-    {
-      "rank": 21,
-      "id": 5233,
-      "name": "ס. נס ציונה",
-      "played": 5,
-      "wins": 1,
-      "draws": 0,
-      "losses": 4,
-      "goalsFor": 13,
-      "goalsAgainst": 26,
-      "difference": -13,
       "points": 3
     },
     {
@@ -1666,9 +1666,9 @@
         "id": 8138,
         "name": "ה.מ יהודה ד' \"צו פיוס\""
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 3,
+      "awayGoals": 3
     },
     {
       "id": "6acc331c9878872a9639ec6c",
@@ -1684,9 +1684,9 @@
         "id": 5541,
         "name": "מכבי עמישב פ\"ת \"צו פיוס\""
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 1,
+      "awayGoals": 1
     },
     {
       "id": "6acc331c9878872a9639ec69",
