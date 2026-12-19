@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-12-19T20:04:41.333Z",
+  "updatedAt": "2026-12-19T23:45:48.327Z",
   "standings": [
     {
       "rank": 1,
@@ -151,6 +151,32 @@
     },
     {
       "rank": 12,
+      "id": 2849,
+      "name": "הפועל כפ\"ס אור",
+      "played": 6,
+      "wins": 3,
+      "draws": 1,
+      "losses": 2,
+      "goalsFor": 16,
+      "goalsAgainst": 17,
+      "difference": -1,
+      "points": 10
+    },
+    {
+      "rank": 13,
+      "id": 1851,
+      "name": "מכבי נתניה 1",
+      "played": 6,
+      "wins": 2,
+      "draws": 1,
+      "losses": 3,
+      "goalsFor": 17,
+      "goalsAgainst": 10,
+      "difference": 7,
+      "points": 7
+    },
+    {
+      "rank": 14,
       "id": 5541,
       "name": "מכבי עמישב פ\"ת \"צו פיוס\"",
       "played": 6,
@@ -163,42 +189,16 @@
       "points": 7
     },
     {
-      "rank": 13,
-      "id": 2849,
-      "name": "הפועל כפ\"ס אור",
-      "played": 5,
-      "wins": 2,
-      "draws": 1,
-      "losses": 2,
-      "goalsFor": 14,
-      "goalsAgainst": 16,
-      "difference": -2,
-      "points": 7
-    },
-    {
-      "rank": 14,
-      "id": 1851,
-      "name": "מכבי נתניה 1",
-      "played": 5,
-      "wins": 2,
-      "draws": 0,
-      "losses": 3,
-      "goalsFor": 15,
-      "goalsAgainst": 8,
-      "difference": 7,
-      "points": 6
-    },
-    {
       "rank": 15,
       "id": 5585,
       "name": "הפ' מרמורק רחובות \"צו פיוס\"",
-      "played": 5,
+      "played": 6,
       "wins": 1,
       "draws": 1,
-      "losses": 3,
-      "goalsFor": 7,
-      "goalsAgainst": 12,
-      "difference": -5,
+      "losses": 4,
+      "goalsFor": 8,
+      "goalsAgainst": 14,
+      "difference": -6,
       "points": 4
     },
     {
@@ -268,6 +268,19 @@
     },
     {
       "rank": 21,
+      "id": 3204,
+      "name": "מ.כ. מכבי אשקלון \"צו פיוס\"",
+      "played": 6,
+      "wins": 1,
+      "draws": 1,
+      "losses": 4,
+      "goalsFor": 11,
+      "goalsAgainst": 31,
+      "difference": -20,
+      "points": 4
+    },
+    {
+      "rank": 22,
       "id": 4912,
       "name": "מ.ס. קדימה צורן \"צו פיוס\"",
       "played": 4,
@@ -277,19 +290,6 @@
       "goalsFor": 6,
       "goalsAgainst": 10,
       "difference": -4,
-      "points": 3
-    },
-    {
-      "rank": 22,
-      "id": 3204,
-      "name": "מ.כ. מכבי אשקלון \"צו פיוס\"",
-      "played": 5,
-      "wins": 1,
-      "draws": 0,
-      "losses": 4,
-      "goalsFor": 9,
-      "goalsAgainst": 29,
-      "difference": -20,
       "points": 3
     },
     {
@@ -1774,9 +1774,9 @@
         "id": 1851,
         "name": "מכבי נתניה 1"
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 2,
+      "awayGoals": 2
     },
     {
       "id": "6acc331c9878872a9639ec6f",
@@ -1792,9 +1792,9 @@
         "id": 2849,
         "name": "הפועל כפ\"ס אור"
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 1,
+      "awayGoals": 2
     },
     {
       "id": "6acc331c9878872a9639ec5e",
