@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-12-19T16:40:52.191Z",
+  "updatedAt": "2026-12-19T20:04:41.333Z",
   "standings": [
     {
       "rank": 1,
@@ -60,6 +60,19 @@
     },
     {
       "rank": 5,
+      "id": 6248,
+      "name": "הפועל ב\"ש לבן",
+      "played": 6,
+      "wins": 5,
+      "draws": 0,
+      "losses": 1,
+      "goalsFor": 25,
+      "goalsAgainst": 12,
+      "difference": 13,
+      "points": 15
+    },
+    {
+      "rank": 6,
       "id": 2866,
       "name": "הפועל רעננה",
       "played": 7,
@@ -72,7 +85,7 @@
       "points": 14
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": 1034,
       "name": "מכבי ת\"א",
       "played": 6,
@@ -85,7 +98,7 @@
       "points": 13
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": 2818,
       "name": "הפ' פ\"ת זכריה רצאבי",
       "played": 6,
@@ -95,19 +108,6 @@
       "goalsFor": 29,
       "goalsAgainst": 14,
       "difference": 15,
-      "points": 12
-    },
-    {
-      "rank": 8,
-      "id": 6248,
-      "name": "הפועל ב\"ש לבן",
-      "played": 5,
-      "wins": 4,
-      "draws": 0,
-      "losses": 1,
-      "goalsFor": 20,
-      "goalsAgainst": 10,
-      "difference": 10,
       "points": 12
     },
     {
@@ -203,19 +203,6 @@
     },
     {
       "rank": 16,
-      "id": 2930,
-      "name": "הפ' ירושלים מזרח",
-      "played": 5,
-      "wins": 1,
-      "draws": 1,
-      "losses": 3,
-      "goalsFor": 9,
-      "goalsAgainst": 15,
-      "difference": -6,
-      "points": 4
-    },
-    {
-      "rank": 17,
       "id": 8138,
       "name": "ה.מ יהודה ד' \"צו פיוס\"",
       "played": 5,
@@ -228,7 +215,7 @@
       "points": 4
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": 5874,
       "name": "הפועל הרצליה עירוני \"צו פיוס\"",
       "played": 5,
@@ -238,6 +225,19 @@
       "goalsFor": 9,
       "goalsAgainst": 17,
       "difference": -8,
+      "points": 4
+    },
+    {
+      "rank": 18,
+      "id": 2930,
+      "name": "הפ' ירושלים מזרח",
+      "played": 6,
+      "wins": 1,
+      "draws": 1,
+      "losses": 4,
+      "goalsFor": 11,
+      "goalsAgainst": 20,
+      "difference": -9,
       "points": 4
     },
     {
@@ -1756,9 +1756,9 @@
         "id": 6248,
         "name": "הפועל ב\"ש לבן"
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 2,
+      "awayGoals": 5
     },
     {
       "id": "6acc331c9878872a9639ec64",
