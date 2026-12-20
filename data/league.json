@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-12-20T15:59:05.138Z",
+  "updatedAt": "2026-12-20T19:56:02.750Z",
   "standings": [
     {
       "rank": 1,
@@ -21,6 +21,19 @@
     },
     {
       "rank": 2,
+      "id": 1850,
+      "name": "מכבי חיפה \"שמואל\"",
+      "played": 7,
+      "wins": 6,
+      "draws": 0,
+      "losses": 1,
+      "goalsFor": 32,
+      "goalsAgainst": 6,
+      "difference": 26,
+      "points": 18
+    },
+    {
+      "rank": 3,
       "id": 4666,
       "name": "בני יהודה ת'א",
       "played": 6,
@@ -30,19 +43,6 @@
       "goalsFor": 31,
       "goalsAgainst": 9,
       "difference": 22,
-      "points": 15
-    },
-    {
-      "rank": 3,
-      "id": 1850,
-      "name": "מכבי חיפה \"שמואל\"",
-      "played": 6,
-      "wins": 5,
-      "draws": 0,
-      "losses": 1,
-      "goalsFor": 25,
-      "goalsAgainst": 6,
-      "difference": 19,
       "points": 15
     },
     {
@@ -216,19 +216,6 @@
     },
     {
       "rank": 17,
-      "id": 5874,
-      "name": "הפועל הרצליה עירוני \"צו פיוס\"",
-      "played": 5,
-      "wins": 1,
-      "draws": 1,
-      "losses": 3,
-      "goalsFor": 9,
-      "goalsAgainst": 17,
-      "difference": -8,
-      "points": 4
-    },
-    {
-      "rank": 18,
       "id": 2930,
       "name": "הפ' ירושלים מזרח",
       "played": 6,
@@ -241,7 +228,7 @@
       "points": 4
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": 3377,
       "name": "בית\"ר י-ם \"צו פיוס\"",
       "played": 5,
@@ -254,7 +241,7 @@
       "points": 4
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": 5233,
       "name": "ס. נס ציונה",
       "played": 6,
@@ -264,6 +251,19 @@
       "goalsFor": 16,
       "goalsAgainst": 29,
       "difference": -13,
+      "points": 4
+    },
+    {
+      "rank": 20,
+      "id": 5874,
+      "name": "הפועל הרצליה עירוני \"צו פיוס\"",
+      "played": 6,
+      "wins": 1,
+      "draws": 1,
+      "losses": 4,
+      "goalsFor": 9,
+      "goalsAgainst": 24,
+      "difference": -15,
       "points": 4
     },
     {
@@ -1810,9 +1810,9 @@
         "id": 5874,
         "name": "הפועל הרצליה עירוני \"צו פיוס\""
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 7,
+      "awayGoals": 0
     },
     {
       "id": "6acc331c9878872a9639ec62",
