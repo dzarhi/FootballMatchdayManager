@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-12-20T10:38:12.432Z",
+  "updatedAt": "2026-12-20T15:59:05.138Z",
   "standings": [
     {
       "rank": 1,
@@ -1833,6 +1833,24 @@
       "awayGoals": null
     },
     {
+      "id": "6acc331c9878872a9639ec81",
+      "round": 8,
+      "date": "2026-12-25",
+      "time": "10:30",
+      "kickoffAt": "2026-12-25T08:30:00.000Z",
+      "home": {
+        "id": 6059,
+        "name": "מ.ס. באר שבע \"צו פיוס\""
+      },
+      "away": {
+        "id": 4912,
+        "name": "מ.ס. קדימה צורן \"צו פיוס\""
+      },
+      "finished": false,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
       "id": "6acc331c9878872a9639ec71",
       "round": 8,
       "date": "2026-12-26",
@@ -1845,24 +1863,6 @@
       "away": {
         "id": 2849,
         "name": "הפועל כפ\"ס אור"
-      },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": "6acc331c9878872a9639ec73",
-      "round": 8,
-      "date": "2026-12-26",
-      "time": null,
-      "kickoffAt": null,
-      "home": {
-        "id": 1515,
-        "name": "מכבי ב\"ש \"צו פיוס\""
-      },
-      "away": {
-        "id": 5585,
-        "name": "הפ' מרמורק רחובות \"צו פיוס\""
       },
       "finished": false,
       "homeGoals": null,
@@ -1995,24 +1995,6 @@
       "awayGoals": null
     },
     {
-      "id": "6acc331c9878872a9639ec81",
-      "round": 8,
-      "date": "2026-12-26",
-      "time": null,
-      "kickoffAt": null,
-      "home": {
-        "id": 6059,
-        "name": "מ.ס. באר שבע \"צו פיוס\""
-      },
-      "away": {
-        "id": 4912,
-        "name": "מ.ס. קדימה צורן \"צו פיוס\""
-      },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": "6acc331c9878872a9639ec83",
       "round": 8,
       "date": "2026-12-26",
@@ -2043,6 +2025,24 @@
       "away": {
         "id": 1850,
         "name": "מכבי חיפה \"שמואל\""
+      },
+      "finished": false,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "6acc331c9878872a9639ec73",
+      "round": 8,
+      "date": "2026-12-30",
+      "time": "18:20",
+      "kickoffAt": "2026-12-30T16:20:00.000Z",
+      "home": {
+        "id": 1515,
+        "name": "מכבי ב\"ש \"צו פיוס\""
+      },
+      "away": {
+        "id": 5585,
+        "name": "הפ' מרמורק רחובות \"צו פיוס\""
       },
       "finished": false,
       "homeGoals": null,
