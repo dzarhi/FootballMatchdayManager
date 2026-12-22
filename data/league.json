@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-12-22T18:55:03.607Z",
+  "updatedAt": "2026-12-22T23:43:49.371Z",
   "standings": [
     {
       "rank": 1,
@@ -190,6 +190,19 @@
     },
     {
       "rank": 15,
+      "id": 4912,
+      "name": "מ.ס. קדימה צורן \"צו פיוס\"",
+      "played": 5,
+      "wins": 2,
+      "draws": 0,
+      "losses": 3,
+      "goalsFor": 12,
+      "goalsAgainst": 10,
+      "difference": 2,
+      "points": 6
+    },
+    {
+      "rank": 16,
       "id": 5585,
       "name": "הפ' מרמורק רחובות \"צו פיוס\"",
       "played": 6,
@@ -199,19 +212,6 @@
       "goalsFor": 8,
       "goalsAgainst": 14,
       "difference": -6,
-      "points": 4
-    },
-    {
-      "rank": 16,
-      "id": 8138,
-      "name": "ה.מ יהודה ד' \"צו פיוס\"",
-      "played": 5,
-      "wins": 1,
-      "draws": 1,
-      "losses": 3,
-      "goalsFor": 11,
-      "goalsAgainst": 18,
-      "difference": -7,
       "points": 4
     },
     {
@@ -255,6 +255,19 @@
     },
     {
       "rank": 20,
+      "id": 8138,
+      "name": "ה.מ יהודה ד' \"צו פיוס\"",
+      "played": 6,
+      "wins": 1,
+      "draws": 1,
+      "losses": 4,
+      "goalsFor": 11,
+      "goalsAgainst": 24,
+      "difference": -13,
+      "points": 4
+    },
+    {
+      "rank": 21,
       "id": 5874,
       "name": "הפועל הרצליה עירוני \"צו פיוס\"",
       "played": 6,
@@ -267,7 +280,7 @@
       "points": 4
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": 3204,
       "name": "מ.כ. מכבי אשקלון \"צו פיוס\"",
       "played": 6,
@@ -278,19 +291,6 @@
       "goalsAgainst": 31,
       "difference": -20,
       "points": 4
-    },
-    {
-      "rank": 22,
-      "id": 4912,
-      "name": "מ.ס. קדימה צורן \"צו פיוס\"",
-      "played": 4,
-      "wins": 1,
-      "draws": 0,
-      "losses": 3,
-      "goalsFor": 6,
-      "goalsAgainst": 10,
-      "difference": -4,
-      "points": 3
     },
     {
       "rank": 23,
@@ -1396,9 +1396,9 @@
         "id": 8138,
         "name": "ה.מ יהודה ד' \"צו פיוס\""
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 6,
+      "awayGoals": 0
     },
     {
       "id": "6acc331c9878872a9639ec53",
