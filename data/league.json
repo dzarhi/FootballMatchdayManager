@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-12-22T23:43:49.371Z",
+  "updatedAt": "2026-12-23T05:13:08.268Z",
   "standings": [
     {
       "rank": 1,
@@ -1851,24 +1851,6 @@
       "awayGoals": null
     },
     {
-      "id": "6acc331c9878872a9639ec71",
-      "round": 8,
-      "date": "2026-12-26",
-      "time": null,
-      "kickoffAt": null,
-      "home": {
-        "id": 1034,
-        "name": "מכבי ת\"א"
-      },
-      "away": {
-        "id": 2849,
-        "name": "הפועל כפ\"ס אור"
-      },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": "6acc331c9878872a9639ec77",
       "round": 8,
       "date": "2026-12-26",
@@ -2043,6 +2025,24 @@
       "away": {
         "id": 5585,
         "name": "הפ' מרמורק רחובות \"צו פיוס\""
+      },
+      "finished": false,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "6acc331c9878872a9639ec71",
+      "round": 8,
+      "date": "2027-01-25",
+      "time": "17:00",
+      "kickoffAt": "2027-01-25T15:00:00.000Z",
+      "home": {
+        "id": 1034,
+        "name": "מכבי ת\"א"
+      },
+      "away": {
+        "id": 2849,
+        "name": "הפועל כפ\"ס אור"
       },
       "finished": false,
       "homeGoals": null,
