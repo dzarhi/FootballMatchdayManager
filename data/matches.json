@@ -253,12 +253,12 @@
     "homeAway": "home",
     "matchType": "league",
     "date": "2026-12-26",
-    "homeGoals": "",
-    "awayGoals": "",
+    "homeGoals": "4",
+    "awayGoals": "2",
     "venueName": "אשדוד סינטטי",
     "address": "בית ואקיל",
     "notes": "מחזור 8",
-    "videoUrl": "",
+    "videoUrl": "https://app.veo.co/matches/20261226-fc-ashdod-2014-vs-vcb7e281/",
     "time": "11:15"
   },
   {
