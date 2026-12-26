@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-12-26T14:27:51.306Z",
+  "updatedAt": "2026-12-26T17:28:55.556Z",
   "standings": [
     {
       "rank": 1,
@@ -34,6 +34,19 @@
     },
     {
       "rank": 3,
+      "id": 6248,
+      "name": "הפועל ב\"ש לבן",
+      "played": 7,
+      "wins": 6,
+      "draws": 0,
+      "losses": 1,
+      "goalsFor": 31,
+      "goalsAgainst": 14,
+      "difference": 17,
+      "points": 18
+    },
+    {
+      "rank": 4,
       "id": 4666,
       "name": "בני יהודה ת'א",
       "played": 6,
@@ -46,7 +59,7 @@
       "points": 15
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": 2818,
       "name": "הפ' פ\"ת זכריה רצאבי",
       "played": 7,
@@ -59,7 +72,7 @@
       "points": 15
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": 2134,
       "name": "הפועל ת\"א \"איתי תמיר\"",
       "played": 7,
@@ -69,19 +82,6 @@
       "goalsFor": 22,
       "goalsAgainst": 8,
       "difference": 14,
-      "points": 15
-    },
-    {
-      "rank": 6,
-      "id": 6248,
-      "name": "הפועל ב\"ש לבן",
-      "played": 6,
-      "wins": 5,
-      "draws": 0,
-      "losses": 1,
-      "goalsFor": 25,
-      "goalsAgainst": 12,
-      "difference": 13,
       "points": 15
     },
     {
@@ -101,13 +101,13 @@
       "rank": 8,
       "id": 2866,
       "name": "הפועל רעננה",
-      "played": 7,
+      "played": 8,
       "wins": 4,
       "draws": 2,
-      "losses": 1,
-      "goalsFor": 14,
-      "goalsAgainst": 13,
-      "difference": 1,
+      "losses": 2,
+      "goalsFor": 16,
+      "goalsAgainst": 19,
+      "difference": -3,
       "points": 14
     },
     {
@@ -1936,9 +1936,9 @@
         "id": 2866,
         "name": "הפועל רעננה"
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 6,
+      "awayGoals": 2
     },
     {
       "id": "6acc331c9878872a9639ec74",
