@@ -4,10 +4,23 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-12-27T15:56:28.529Z",
+  "updatedAt": "2026-12-27T20:29:03.538Z",
   "standings": [
     {
       "rank": 1,
+      "id": 1049,
+      "name": "מכבי פ\"ת מנשה משיח",
+      "played": 7,
+      "wins": 7,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 43,
+      "goalsAgainst": 6,
+      "difference": 37,
+      "points": 21
+    },
+    {
+      "rank": 2,
       "id": 1850,
       "name": "מכבי חיפה \"שמואל\"",
       "played": 8,
@@ -20,20 +33,20 @@
       "points": 21
     },
     {
-      "rank": 2,
-      "id": 1049,
-      "name": "מכבי פ\"ת מנשה משיח",
-      "played": 6,
+      "rank": 3,
+      "id": 4666,
+      "name": "בני יהודה ת'א",
+      "played": 7,
       "wins": 6,
       "draws": 0,
-      "losses": 0,
-      "goalsFor": 37,
-      "goalsAgainst": 5,
-      "difference": 32,
+      "losses": 1,
+      "goalsFor": 36,
+      "goalsAgainst": 9,
+      "difference": 27,
       "points": 18
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": 6248,
       "name": "הפועל ב\"ש לבן",
       "played": 7,
@@ -44,19 +57,6 @@
       "goalsAgainst": 14,
       "difference": 17,
       "points": 18
-    },
-    {
-      "rank": 4,
-      "id": 4666,
-      "name": "בני יהודה ת'א",
-      "played": 6,
-      "wins": 5,
-      "draws": 0,
-      "losses": 1,
-      "goalsFor": 31,
-      "goalsAgainst": 9,
-      "difference": 22,
-      "points": 15
     },
     {
       "rank": 5,
@@ -125,6 +125,19 @@
     },
     {
       "rank": 10,
+      "id": 2254,
+      "name": "הפועל ראשל\"צ",
+      "played": 7,
+      "wins": 4,
+      "draws": 1,
+      "losses": 2,
+      "goalsFor": 18,
+      "goalsAgainst": 11,
+      "difference": 7,
+      "points": 13
+    },
+    {
+      "rank": 11,
       "id": 4895,
       "name": "הפועל ר\"ג דרום",
       "played": 7,
@@ -137,7 +150,7 @@
       "points": 12
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": 1851,
       "name": "מכבי נתניה 1",
       "played": 7,
@@ -147,19 +160,6 @@
       "goalsFor": 24,
       "goalsAgainst": 11,
       "difference": 13,
-      "points": 10
-    },
-    {
-      "rank": 12,
-      "id": 2254,
-      "name": "הפועל ראשל\"צ",
-      "played": 6,
-      "wins": 3,
-      "draws": 1,
-      "losses": 2,
-      "goalsFor": 17,
-      "goalsAgainst": 11,
-      "difference": 6,
       "points": 10
     },
     {
@@ -192,17 +192,43 @@
       "rank": 15,
       "id": 5541,
       "name": "מכבי עמישב פ\"ת \"צו פיוס\"",
-      "played": 6,
+      "played": 7,
       "wins": 2,
       "draws": 1,
-      "losses": 3,
+      "losses": 4,
       "goalsFor": 17,
-      "goalsAgainst": 12,
-      "difference": 5,
+      "goalsAgainst": 13,
+      "difference": 4,
       "points": 7
     },
     {
       "rank": 16,
+      "id": 3377,
+      "name": "בית\"ר י-ם \"צו פיוס\"",
+      "played": 6,
+      "wins": 1,
+      "draws": 2,
+      "losses": 3,
+      "goalsFor": 9,
+      "goalsAgainst": 19,
+      "difference": -10,
+      "points": 5
+    },
+    {
+      "rank": 17,
+      "id": 3204,
+      "name": "מ.כ. מכבי אשקלון \"צו פיוס\"",
+      "played": 7,
+      "wins": 1,
+      "draws": 2,
+      "losses": 4,
+      "goalsFor": 12,
+      "goalsAgainst": 32,
+      "difference": -20,
+      "points": 5
+    },
+    {
+      "rank": 18,
       "id": 5585,
       "name": "הפ' מרמורק רחובות \"צו פיוס\"",
       "played": 6,
@@ -212,32 +238,6 @@
       "goalsFor": 8,
       "goalsAgainst": 14,
       "difference": -6,
-      "points": 4
-    },
-    {
-      "rank": 17,
-      "id": 3377,
-      "name": "בית\"ר י-ם \"צו פיוס\"",
-      "played": 5,
-      "wins": 1,
-      "draws": 1,
-      "losses": 3,
-      "goalsFor": 8,
-      "goalsAgainst": 18,
-      "difference": -10,
-      "points": 4
-    },
-    {
-      "rank": 18,
-      "id": 8138,
-      "name": "ה.מ יהודה ד' \"צו פיוס\"",
-      "played": 6,
-      "wins": 1,
-      "draws": 1,
-      "losses": 4,
-      "goalsFor": 11,
-      "goalsAgainst": 24,
-      "difference": -13,
       "points": 4
     },
     {
@@ -255,15 +255,15 @@
     },
     {
       "rank": 20,
-      "id": 5874,
-      "name": "הפועל הרצליה עירוני \"צו פיוס\"",
-      "played": 6,
+      "id": 8138,
+      "name": "ה.מ יהודה ד' \"צו פיוס\"",
+      "played": 7,
       "wins": 1,
       "draws": 1,
-      "losses": 4,
-      "goalsFor": 9,
-      "goalsAgainst": 24,
-      "difference": -15,
+      "losses": 5,
+      "goalsFor": 12,
+      "goalsAgainst": 30,
+      "difference": -18,
       "points": 4
     },
     {
@@ -281,14 +281,14 @@
     },
     {
       "rank": 22,
-      "id": 3204,
-      "name": "מ.כ. מכבי אשקלון \"צו פיוס\"",
-      "played": 6,
+      "id": 5874,
+      "name": "הפועל הרצליה עירוני \"צו פיוס\"",
+      "played": 7,
       "wins": 1,
       "draws": 1,
-      "losses": 4,
-      "goalsFor": 11,
-      "goalsAgainst": 31,
+      "losses": 5,
+      "goalsFor": 9,
+      "goalsAgainst": 29,
       "difference": -20,
       "points": 4
     },
@@ -1954,9 +1954,9 @@
         "id": 2254,
         "name": "הפועל ראשל\"צ"
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 0,
+      "awayGoals": 1
     },
     {
       "id": "6acc331c9878872a9639ec7b",
@@ -1972,9 +1972,9 @@
         "id": 1049,
         "name": "מכבי פ\"ת מנשה משיח"
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 1,
+      "awayGoals": 6
     },
     {
       "id": "6acc331c9878872a9639ec83",
@@ -1990,9 +1990,9 @@
         "id": 4666,
         "name": "בני יהודה ת'א"
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 0,
+      "awayGoals": 5
     },
     {
       "id": "6acc331c9878872a9639ec7f",
@@ -2008,9 +2008,9 @@
         "id": 3204,
         "name": "מ.כ. מכבי אשקלון \"צו פיוס\""
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 1,
+      "awayGoals": 1
     },
     {
       "id": "6acc331c9878872a9639ec73",
