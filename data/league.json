@@ -4,7 +4,7 @@
   "seasonId": 28,
   "teamId": 1243,
   "leagueName": "ליגת ילדים ב' מרכז",
-  "updatedAt": "2026-12-30T15:52:42.317Z",
+  "updatedAt": "2026-12-30T21:53:21.555Z",
   "standings": [
     {
       "rank": 1,
@@ -138,6 +138,19 @@
     },
     {
       "rank": 11,
+      "id": 4912,
+      "name": "מ.ס. קדימה צורן \"צו פיוס\"",
+      "played": 7,
+      "wins": 4,
+      "draws": 0,
+      "losses": 3,
+      "goalsFor": 30,
+      "goalsAgainst": 11,
+      "difference": 19,
+      "points": 12
+    },
+    {
+      "rank": 12,
       "id": 4895,
       "name": "הפועל ר\"ג דרום",
       "played": 7,
@@ -150,7 +163,7 @@
       "points": 12
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": 1851,
       "name": "מכבי נתניה 1",
       "played": 7,
@@ -163,7 +176,7 @@
       "points": 10
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": 2849,
       "name": "הפועל כפ\"ס אור",
       "played": 6,
@@ -174,19 +187,6 @@
       "goalsAgainst": 17,
       "difference": -1,
       "points": 10
-    },
-    {
-      "rank": 14,
-      "id": 4912,
-      "name": "מ.ס. קדימה צורן \"צו פיוס\"",
-      "played": 6,
-      "wins": 3,
-      "draws": 0,
-      "losses": 3,
-      "goalsFor": 26,
-      "goalsAgainst": 11,
-      "difference": 15,
-      "points": 9
     },
     {
       "rank": 15,
@@ -205,13 +205,13 @@
       "rank": 16,
       "id": 3377,
       "name": "בית\"ר י-ם \"צו פיוס\"",
-      "played": 6,
+      "played": 7,
       "wins": 1,
       "draws": 2,
-      "losses": 3,
+      "losses": 4,
       "goalsFor": 9,
-      "goalsAgainst": 19,
-      "difference": -10,
+      "goalsAgainst": 23,
+      "difference": -14,
       "points": 5
     },
     {
@@ -231,13 +231,13 @@
       "rank": 18,
       "id": 5585,
       "name": "הפ' מרמורק רחובות \"צו פיוס\"",
-      "played": 6,
+      "played": 7,
       "wins": 1,
       "draws": 1,
-      "losses": 4,
-      "goalsFor": 8,
-      "goalsAgainst": 14,
-      "difference": -6,
+      "losses": 5,
+      "goalsFor": 11,
+      "goalsAgainst": 18,
+      "difference": -7,
       "points": 4
     },
     {
@@ -296,14 +296,14 @@
       "rank": 23,
       "id": 1515,
       "name": "מכבי ב\"ש \"צו פיוס\"",
-      "played": 7,
-      "wins": 0,
+      "played": 8,
+      "wins": 1,
       "draws": 0,
       "losses": 7,
-      "goalsFor": 7,
-      "goalsAgainst": 41,
-      "difference": -34,
-      "points": 0
+      "goalsFor": 11,
+      "goalsAgainst": 44,
+      "difference": -33,
+      "points": 3
     },
     {
       "rank": 24,
@@ -1828,9 +1828,9 @@
         "id": 3377,
         "name": "בית\"ר י-ם \"צו פיוס\""
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 4,
+      "awayGoals": 0
     },
     {
       "id": "6acc331c9878872a9639ec81",
@@ -2026,9 +2026,9 @@
         "id": 5585,
         "name": "הפ' מרמורק רחובות \"צו פיוס\""
       },
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null
+      "finished": true,
+      "homeGoals": 4,
+      "awayGoals": 3
     },
     {
       "id": "6acc331c9878872a9639ec71",
